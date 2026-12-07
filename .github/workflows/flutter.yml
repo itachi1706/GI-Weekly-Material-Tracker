@@ -381,7 +381,7 @@ jobs:
           cp ./release/app-arm64-v8a-release.apk ./firebase/app.apk
           cp release-dogfood.txt ./firebase
       - name: Deploy APK to Firebase App Distribution
-        uses: w9jds/firebase-action@e01972352bce28ca4658ce13d6abefd26053a4e2 # v15.37.0
+        uses: w9jds/firebase-action@5d30251879026556aabf6fdf67a0d3fa5eebb440 # v15.38.1
         with:
           args: appdistribution:distribute app.apk --app $FIREBASE_APPID --groups "dogfooder" --release-notes-file "release-dogfood.txt" --debug
         env:
