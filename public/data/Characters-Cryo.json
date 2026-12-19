@@ -366,6 +366,379 @@
       "hoyowiki": 13,
       "subCollection": {}
     },
+    "Anastasya": {
+      "image": "Characters/Cryo/Anastasya.png",
+      "gender": "Female",
+      "birthday": "22/12",
+      "caption": "Frostcrown Revival",
+      "titles": [
+        "Tsaritsa of All Snezhnaya"
+      ],
+      "name": "Anastasya",
+      "fullName": "Anastasya Feodorovna Snezhnaya",
+      "description": "The Tsaritsa, sovereign of all Snezhnaya and the Cryo Archon whom the Fatui serve — she who has sworn to defy the Heavenly Principles.",
+      "nation": "Snezhnaya",
+      "weapon": "Bow",
+      "rarity": 5,
+      "affiliation": "Court of the Pale Star, The Seven, Zapolyarny Palace, Archons",
+      "constellation": "Autocratrix Anastasis",
+      "outfits": [
+        "Winters_Lament"
+      ],
+      "talents": {
+        "ascension": {
+          "2": {
+            "mora": 12500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Teachings_of_Charity",
+            "material3qty": 3,
+            "material4": "Chimeric_Core",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery1",
+            "material4type": "common1"
+          },
+          "3": {
+            "mora": 17500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Charity",
+            "material3qty": 2,
+            "material4": "Symbiotic_Chimeric_Nucleus",
+            "material4qty": 3,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "4": {
+            "mora": 25000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Charity",
+            "material3qty": 4,
+            "material4": "Symbiotic_Chimeric_Nucleus",
+            "material4qty": 4,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "5": {
+            "mora": 30000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Charity",
+            "material3qty": 6,
+            "material4": "Symbiotic_Chimeric_Nucleus",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "6": {
+            "mora": 37500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Charity",
+            "material3qty": 9,
+            "material4": "Symbiotic_Chimeric_Nucleus",
+            "material4qty": 9,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "7": {
+            "mora": 120000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Effulgent_Illusions_Crown",
+            "material2qty": 1,
+            "material3": "Philosophies_of_Charity",
+            "material3qty": 4,
+            "material4": "Prime_Chimeric_Nexus",
+            "material4qty": 4,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "8": {
+            "mora": 260000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Effulgent_Illusions_Crown",
+            "material2qty": 1,
+            "material3": "Philosophies_of_Charity",
+            "material3qty": 6,
+            "material4": "Prime_Chimeric_Nexus",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "9": {
+            "mora": 450000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Effulgent_Illusions_Crown",
+            "material2qty": 2,
+            "material3": "Philosophies_of_Charity",
+            "material3qty": 12,
+            "material4": "Prime_Chimeric_Nexus",
+            "material4qty": 9,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "10": {
+            "mora": 700000,
+            "material1": "Crown_of_Insight",
+            "material1qty": 1,
+            "material2": "Effulgent_Illusions_Crown",
+            "material2qty": 2,
+            "material3": "Philosophies_of_Charity",
+            "material3qty": 16,
+            "material4": "Prime_Chimeric_Nexus",
+            "material4qty": 12,
+            "material1type": "crown",
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          }
+        },
+        "passives": {
+          "The_Radiant_Reign_of_Night": {
+            "name": "The Radiant Reign of Night",
+            "effect": "All party members gain Accolades for 20s after Anastasya uses her Elemental Skill Polestar's Divine Judgment, increasing their CRIT DMG by 12%.\nWhen a party member is Sealed, their Accolades are temporarily divided equally among party members who are not Sealed until 8s after that character's Sealed state ends.",
+            "image": "Talents/Passive/Talent_The_Radiant_Reign_of_Night.png",
+            "order": 0,
+            "type": "Passive 1"
+          },
+          "Lament_for_the_Lost": {
+            "name": "Lament for the Lost",
+            "effect": "While Anastasya is in the party, Stellar Glimmer reactions triggered by any party member gain the following effects:\nStellar-Conduct: The Polestar Field will be further enhanced each time it grants a buff, and creating a Starlight Prism will cause the Field to generate a buff instantly;\nStellar Swirl: Newly created Stellar Vortices and Wandering Vortices are also immediately raised to Level 2. This level increase can trigger once every 1s. Stellar Swirl's base reaction multiplier is increased by 10%.",
+            "image": "Talents/Passive/Talent_Lament_for_the_Lost.png",
+            "order": 1,
+            "type": "Passive 2"
+          },
+          "Immaculate_Return": {
+            "name": "Immaculate Return",
+            "effect": "Anastasya will be in the Radiance: Stellar-Conduct state while within a Polestar Field, and in the Radiance: Stellar Swirl state for 8s after a party member triggers a Stellar Swirl reaction nearby.\nParty members trigger Stellar-Conduct/Stellar Swirl reactions instead of Superconduct/Cryo Swirl reactions, respectively. Anastasya also increases party members' Stellar-Conduct and Stellar Swirl base DMG by 0.7% for every 100 ATK she has, up to a maximum increase of 14%.",
+            "image": "Talents/Passive/Talent_Immaculate_Return.png",
+            "order": 2,
+            "type": "Passive 3"
+          },
+          "The_Falling_Snows_Favor": {
+            "name": "The Falling Snow's Favor",
+            "effect": "Party members gradually restore HP while out of combat in Snezhnaya (excluding Nod-Krai). This does not take effect in Domains, Trounce Domains, or the Spiral Abyss.\nAdditionally, while Anastasya is in the party, the Eye of Graeae does not lose energy, and its energy is immediately replenished to 30% if it is below 30%.",
+            "image": "Talents/Passive/Talent_The_Falling_Snows_Favor.png",
+            "order": 3,
+            "type": "Passive 4"
+          }
+        },
+        "attack": {
+          "The_Dawn_Beyond_the_Everwinter": {
+            "name": "The Dawn Beyond the Everwinter",
+            "effect": "Normal Attack\nPerforms up to 5 consecutive shots with a bow.\n\nCharged Attack\nPerforms a more precise Aimed Shot with increased DMG.\nWhile aiming, Cryo will accumulate on the arrowhead. A fully charged Cryo arrow will deal Cryo DMG.\n\nPlunging Attack\nFires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact.",
+            "image": "Talents/Normal/Bow_Cryo.png",
+            "order": 0,
+            "type": "Normal/Charged Attack"
+          },
+          "Polestars_Divine_Judgment": {
+            "name": "Polestar's Divine Judgment",
+            "effect": "Reveals the true nature of Transcendence, dealing AoE Cryo DMG and unleashing her power in different ways and gaining different Blessings depending on whether the skill is tapped or held.\n\nTap\nGains the Blessing of Love and summons the Palestar Crown, an heirloom of the imperial court.\nThe Palestar Crown follows the active character and deals 2 instances of AoE Cryo DMG to nearby opponents every 2s.\nRadiance: Stellar Glimmer: The second instance of DMG dealt by each Palestar Crown attack becomes AoE Cryo DMG that is considered DMG from the corresponding Stellar Glimmer reaction.\n\nHold\nGains the Blessing of Honor and demonstrates the consummate skill at arms passed down by the imperial court.\nIn this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the Blessed Spear: Dolgomernoye, dealing AoE Cryo DMG that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.\nRadiance: Stellar Glimmer: The final instance of DMG from each Normal Attack performed with the Blessed Spear becomes AoE Cryo DMG that is considered DMG from the corresponding Stellar Glimmer reaction.",
+            "image": "Talents/Skill/Talent_Polestars_Divine_Judgment.png",
+            "order": 1,
+            "type": "Elemental Skill"
+          },
+          "To_the_New_World": {
+            "name": "To the New World",
+            "effect": "Anastasya's current Blessing determines which Elemental Burst she can use and how she wields the power of Sealing.\n\nTo the New World\nCan be used while Anastasya holds the Blessing of Love. Deals AoE Cryo DMG and pauses the Palestar Crown's duration timer.\nDuring this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of AoE Cryo DMG that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also Seals herself when she switches off-field during this time. When her Sealed state ends, she can use the special Unsealing Elemental Skill Palestar Edict: Triumph.\n\nThe Evernight Yields to Dawn\nCan be used while Anastasya holds the Blessing of Honor. Unleashes the power of the Blessed Spear, dealing AoE Cryo DMG considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.\nAnastasya also Seals up to 3 other party members. When the Sealed state ends, Anastasya can use the special Unsealing Elemental Skill Palestar Edict: Doom.\n\nRadiance: Stellar Glimmer: All Stellar-Conduct reaction DMG described above is instead dealt as AoE Cryo DMG that is considered DMG from the corresponding Stellar Glimmer reaction.",
+            "image": "Talents/Burst/Talent_To_the_New_World.png",
+            "order": 2,
+            "type": "Elemental Burst"
+          }
+        }
+      },
+      "constellations": {
+        "1": {
+          "name": "To Years Past, To Hearts Still Alight",
+          "effect": "The Ascension Passive The Radiant Reign of Night is enhanced: Accolades also increase the ATK of Cryo characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60.\nAdditionally, when a character is Sealed, the equal division of Accolades will not cause the sharing characters' Accolades to be dispelled. When Anastasya is Sealed, the Accolades split equally between each of the other characters will provide 300% of their original bonuses.",
+          "image": "Constellation/To_Years_Past_To_Hearts_Still_Alight.png"
+        },
+        "2": {
+          "name": "To Winter, All Who Taste Its Bite",
+          "effect": "After Anastasya uses her Elemental Skill, Polestar's Divine Judgment, the following effects apply based on her current Blessing:\nLove: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s;\nHonor: DMG dealt by Anastasya's Normal Attacks, Elemental Burst The Evernight Yields to Dawn, and special Unsealing Elemental Skill Palestar Edict: Doom is increased to 130% of the original for 15s.\n\nAdditionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is Elevated by 5%.",
+          "image": "Constellation/To_Winter_All_Who_Taste_Its_Bite.png"
+        },
+        "3": {
+          "name": "To White Nights, Set Our Grief Afire",
+          "effect": "Increases the Level of the Elemental Burst To the New World by 3.\nMaximum upgrade level is 15.",
+          "image": "Constellation/To_White_Nights_Set_Our_Grief_Afire.png"
+        },
+        "4": {
+          "name": "To Tyrants, Sing The Rebel's Choir",
+          "effect": "Enhances Accolades, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values.",
+          "image": "Constellation/To_Tyrants_Sing_The_Rebels_Choir.png"
+        },
+        "5": {
+          "name": "March On, Till Rot's Last Ember Dies",
+          "effect": "Increases the Level of Polestar's Divine Judgment by 3.\nMaximum upgrade level is 15.",
+          "image": "Constellation/March_On_Till_Rots_Last_Ember_Dies.png"
+        },
+        "6": {
+          "name": "Look Up, a Dawn Unstained Shall Rise",
+          "effect": "After Anastasya uses her Elemental Skill, Polestar's Divine Judgment, the following effects apply based on her current Blessing:\nLove: The next time another character is switched onto the field, an effect equivalent to Palestar Edict: Triumph will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is Elevated by 10%;\nHonor: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of Palestar Edict: Doom will be triggered, dealing 250% of its original DMG. If the other party members are not Sealed, Anastasya is considered to possess the Accolades of all party members for this attack. The above effects are removed when other party members' Sealed status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is Elevated by 20%.\n\nThe above effects last for 30s and can be triggered once every 15s.",
+          "image": "Constellation/Look_Up_a_Dawn_Unstained_Shall_Rise.png"
+        }
+      },
+      "ascension": {
+        "1": {
+          "material2qty": 0,
+          "material1": "Shivada_Jade_Silver",
+          "material1qty": 1,
+          "mora": 20000,
+          "material2": null,
+          "level": 20,
+          "material4": "Chimeric_Core",
+          "material4qty": 3,
+          "material3qty": 3,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem1",
+          "material2type": null,
+          "material3type": "local_speciality",
+          "material4type": "common1"
+        },
+        "2": {
+          "material2qty": 2,
+          "material1": "Shivada_Jade_Fragment",
+          "material1qty": 3,
+          "mora": 40000,
+          "material2": "Shattered_Stability_Anchor",
+          "level": 40,
+          "material4": "Chimeric_Core",
+          "material4qty": 15,
+          "material3qty": 10,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem2",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common1"
+        },
+        "3": {
+          "material2qty": 4,
+          "material1": "Shivada_Jade_Fragment",
+          "material1qty": 6,
+          "mora": 60000,
+          "material2": "Shattered_Stability_Anchor",
+          "level": 50,
+          "material4": "Symbiotic_Chimeric_Nucleus",
+          "material4qty": 12,
+          "material3qty": 20,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem2",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common2"
+        },
+        "4": {
+          "material2qty": 8,
+          "material1": "Shivada_Jade_Chunk",
+          "material1qty": 3,
+          "mora": 80000,
+          "material2": "Shattered_Stability_Anchor",
+          "level": 60,
+          "material4": "Symbiotic_Chimeric_Nucleus",
+          "material4qty": 18,
+          "material3qty": 30,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem3",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common2"
+        },
+        "5": {
+          "material2qty": 12,
+          "material1": "Shivada_Jade_Chunk",
+          "material1qty": 6,
+          "mora": 100000,
+          "material2": "Shattered_Stability_Anchor",
+          "level": 70,
+          "material4": "Prime_Chimeric_Nexus",
+          "material4qty": 12,
+          "material3qty": 45,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem3",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common3"
+        },
+        "6": {
+          "material2qty": 20,
+          "material1": "Shivada_Jade_Gemstone",
+          "material1qty": 6,
+          "mora": 120000,
+          "material2": "Shattered_Stability_Anchor",
+          "level": 80,
+          "material4": "Prime_Chimeric_Nexus",
+          "material4qty": 24,
+          "material3qty": 60,
+          "material3": "Fairy_Wormwood",
+          "material1type": "gem4",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common3"
+        }
+      },
+      "materials": {
+        "ascension": {
+          "common1": "Chimeric_Core",
+          "common2": "Symbiotic_Chimeric_Nucleus",
+          "common3": "Prime_Chimeric_Nexus",
+          "gem1": "Shivada_Jade_Silver",
+          "gem2": "Shivada_Jade_Fragment",
+          "gem3": "Shivada_Jade_Chunk",
+          "gem4": "Shivada_Jade_Gemstone",
+          "boss_drop": "Shattered_Stability_Anchor",
+          "local_speciality": "Fairy_Wormwood"
+        },
+        "talents": {
+          "common1": "Chimeric_Core",
+          "common2": "Symbiotic_Chimeric_Nucleus",
+          "common3": "Prime_Chimeric_Nexus",
+          "mastery1": "Teachings_of_Charity",
+          "mastery2": "Guide_to_Charity",
+          "mastery3": "Philosophies_of_Charity",
+          "weekly_boss_drop": "Effulgent_Illusions_Crown",
+          "crown": "Crown_of_Insight"
+        }
+      },
+      "introduction": "The Tsaritsa of All Snezhnaya, Eternal Sovereign Under the Pale Star, Protectress of the Fae Kindreds and of the Lineages of the Peoples of the North, Holy One of All Winters, Sovereign of Grace and Absolution, Grand Suzerain of the Princes of Snezhnograd, Glupov, Kitezh, and Belovodye, Ruler and Conqueror of the Frozen Lands Beneath the Aurora, Devoted Bestower of Boundless Grace, Anastasya Feodorovna Snezhnaya.",
+      "paimonmoepath": "characters/anastasya",
+      "genshinggpath": "characters/anastasya",
+      "element": "Cryo",
+      "released": true,
+      "wiki": "https://genshin-impact.fandom.com/wiki/Anastasya",
+      "hoyowiki": 13830,
+      "subCollection": {}
+    },
     "Charlotte": {
       "image": "Characters/Cryo/Charlotte.png",
       "gender": "Female",
