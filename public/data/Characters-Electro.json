@@ -1470,6 +1470,379 @@
       "hoyowiki": 2813,
       "subCollection": {}
     },
+    "Danica": {
+      "image": "Characters/Electro/Danica.png",
+      "gender": "Female",
+      "birthday": "9/4",
+      "caption": "Winter Palace's Attendant Shadow",
+      "titles": [
+        "Head Maid of the Zapolyarny Palace Court"
+      ],
+      "name": "Danica",
+      "fullName": "Danica Postelnitskaya",
+      "description": "The Head Maid of Zapolyarny Palace, exacting in her duties and formidable in combat.",
+      "nation": "Snezhnaya",
+      "weapon": "Claymore",
+      "rarity": 5,
+      "affiliation": "Zapolyarny Palace",
+      "constellation": "Orcinus Orca",
+      "outfits": [
+        "Anchored_in_Grace"
+      ],
+      "talents": {
+        "ascension": {
+          "2": {
+            "mora": 12500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Teachings_of_Glory",
+            "material3qty": 3,
+            "material4": "Ethereal_Glimmershard",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery1",
+            "material4type": "common1"
+          },
+          "3": {
+            "mora": 17500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Glory",
+            "material3qty": 2,
+            "material4": "Ethereal_Crystal",
+            "material4qty": 3,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "4": {
+            "mora": 25000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Glory",
+            "material3qty": 4,
+            "material4": "Ethereal_Crystal",
+            "material4qty": 4,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "5": {
+            "mora": 30000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Glory",
+            "material3qty": 6,
+            "material4": "Ethereal_Crystal",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "6": {
+            "mora": 37500,
+            "material1": null,
+            "material1qty": 0,
+            "material2": null,
+            "material2qty": 0,
+            "material3": "Guide_to_Glory",
+            "material3qty": 9,
+            "material4": "Ethereal_Crystal",
+            "material4qty": 9,
+            "material1type": null,
+            "material2type": null,
+            "material3type": "mastery2",
+            "material4type": "common2"
+          },
+          "7": {
+            "mora": 120000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Twisted_Withered_Branch",
+            "material2qty": 1,
+            "material3": "Philosophies_of_Glory",
+            "material3qty": 4,
+            "material4": "Ethereal_Crystalscale_Stone",
+            "material4qty": 4,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "8": {
+            "mora": 260000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Twisted_Withered_Branch",
+            "material2qty": 1,
+            "material3": "Philosophies_of_Glory",
+            "material3qty": 6,
+            "material4": "Ethereal_Crystalscale_Stone",
+            "material4qty": 6,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "9": {
+            "mora": 450000,
+            "material1": null,
+            "material1qty": 0,
+            "material2": "Twisted_Withered_Branch",
+            "material2qty": 2,
+            "material3": "Philosophies_of_Glory",
+            "material3qty": 12,
+            "material4": "Ethereal_Crystalscale_Stone",
+            "material4qty": 9,
+            "material1type": null,
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          },
+          "10": {
+            "mora": 700000,
+            "material1": "Crown_of_Insight",
+            "material1qty": 1,
+            "material2": "Twisted_Withered_Branch",
+            "material2qty": 2,
+            "material3": "Philosophies_of_Glory",
+            "material3qty": 16,
+            "material4": "Ethereal_Crystalscale_Stone",
+            "material4qty": 12,
+            "material1type": "crown",
+            "material2type": "weekly_boss_drop",
+            "material3type": "mastery3",
+            "material4type": "common3"
+          }
+        },
+        "passives": {
+          "Hymn_of_Ancient_Waves": {
+            "name": "Hymn of Ancient Waves",
+            "effect": "The Storm Anchor also reduces nearby opponents' Electro RES by 15%.\nRadiance: Stellar-Conduct: Opponents near the Storm Anchor have their Electro RES reduced by an additional 15% and their Cryo RES reduced by 30%.",
+            "image": "Talents/Passive/Talent_Hymn_of_Ancient_Waves.png",
+            "order": 0,
+            "type": "Passive 1"
+          },
+          "Time_to_Clean_House": {
+            "name": "Time to Clean House",
+            "effect": "After using Will to Purge, Danica gains 20% ATK SPD, and her Normal Attacks using the Storm Anchor grant her an additional 25 Will to Cleanse when they hit an opponent. The above effects can stack up to 3 times.\nDanica gains 20% ATK after using Will to Protect.\nEach of these effects lasts until its corresponding Attendant Form ends.",
+            "image": "Talents/Passive/Talent_Time_to_Clean_House.png",
+            "order": 1,
+            "type": "Passive 2"
+          },
+          "Nothing_Overlooked": {
+            "name": "Nothing Overlooked",
+            "effect": "When party members trigger Superconduct, it will be changed to Stellar-Conduct, and party members' Base Stellar-Conduct DMG will be increased based on Danica's ATK: Every 100 ATK she has increases the Base Stellar-Conduct DMG by 0.7%. The maximum increase that can be gained this way is 14%.\nAdditionally, when Danica is within a Polestar Field, she will enter the Radiance: Stellar-Conduct state.",
+            "image": "Talents/Passive/Talent_Nothing_Overlooked.png",
+            "order": 2,
+            "type": "Passive 3"
+          },
+          "Unbothered_by_Frost_and_Snow": {
+            "name": "Unbothered by Frost and Snow",
+            "effect": "Your own party members gain the Swift Stride effect in Sheer Cold environments: Movement SPD is increased by 10% while Stamina Consumption is decreased by 10%. Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack with itself.",
+            "image": "Talents/Passive/Talent_Unbothered_by_Frost_and_Snow.png",
+            "order": 3,
+            "type": "Passive 4"
+          }
+        },
+        "attack": {
+          "Canon_of_Cleanliness": {
+            "name": "Canon of Cleanliness",
+            "effect": "Normal Attack\nPerforms up to 4 consecutive strikes.\n\nCharged Attack\nDrains Stamina over time to perform continuous slashes.\nAt the end of the sequence, performs a more powerful slash.\n\nPlunging Attack\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+            "image": "Talents/Normal/Claymore_Electro.png",
+            "order": 0,
+            "type": "Normal/Charged Attack"
+          },
+          "Scouring_Anchor": {
+            "name": "Scouring Anchor",
+            "effect": "Swings her chain and anchor to deal AoE Electro DMG to nearby opponents and summon a Storm Anchor, an indispensable tool for any maid.\nThe Storm Anchor follows your own active character and assists in combat in different ways depending on whether or not Danica is on the field. If Danica is:\nOff field: The Storm Anchor performs a coordinated attack that deals AoE Electro DMG when your active character's Electro or Cryo attacks hit an opponent. This effect can be triggered once every 1.5s;\nOn field: Danica uses the Storm Anchor for her Normal Attacks, dealing Electro DMG that cannot be overridden by any other elemental infusion. She cannot perform Charged or Plunging Attacks.\n\nAdditionally, Danica can accumulate the special resource Will to Cleanse while the Storm Anchor is present. She gains this resource when another active character in your party hits an opponent with an Electro or Cryo attack, or when her own Normal Attacks using the Storm Anchor hit an opponent.\nOnce Will to Cleanse reaches its maximum, Danica can consume all her Will to Cleanse to use a special Elemental Skill based on whether or not she is on the field. If Danica is:\nOff field: Switching to Danica unleashes the special Elemental Skill Will to Protect, creating a Royal Aegis and causing her to enter Maid: Royal Guard form;\nOn field: Danica can use the special Elemental Skill Will to Purge and enter Maid: Cleaner form.\n\nUsing Danica's Elemental Skill again while her Storm Anchor is active will not refresh the existing Storm Anchor's duration.",
+            "image": "Talents/Skill/Talent_Scouring_Anchor.png",
+            "order": 1,
+            "type": "Elemental Skill"
+          },
+          "Rite_to_Cleanse_the_World": {
+            "name": "Rite to Cleanse the World",
+            "effect": "Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal AoE Electro DMG.\n\nRadiance: Stellar-Conduct:\nThe first and fifth attacks deal additional AoE Electro DMG that is considered Stellar-Conduct reaction DMG;\nFor 20s after using her Elemental Burst, Danica also gains additional enhancements while in an Attendant Form, depending on the form she is in. If Danica is in:\nMaid: Royal Guard form: Increases the ATK of all party members based on Danica's ATK;\nMaid: Cleaner form: Fills Danica's Will to Cleanse to its maximum and increases the DMG dealt by the special Elemental Skill Will to Purge.\nThe corresponding enhancements are removed when Danica leaves her Attendant Form.",
+            "image": "Talents/Burst/Talent_Rite_to_Cleanse_the_World.png",
+            "order": 2,
+            "type": "Elemental Burst"
+          }
+        }
+      },
+      "constellations": {
+        "1": {
+          "name": "Service in the Frozen Palace",
+          "effect": "Danica regenerates 20 Elemental Energy when she uses the special Elemental Skill Will to Purge or Will to Protect. This effect can be triggered once every 14s.\nAdditionally, using the Elemental Burst Rite to Cleanse the World increases the enhancements for Maid: Cleaner form by 120% and the enhancements for Maid: Royal Guard form by 100%.",
+          "image": "Constellation/Service_in_the_Frozen_Palace.png"
+        },
+        "2": {
+          "name": "Stillness Amid Searing Sands",
+          "effect": "Danica can immediately use the special Elemental Skill Will to Protect when she enters combat.\nDanica gains Cleansing Edict for 6s after using her special Elemental Skill in this way. For the duration, she can hold the Normal Attack button to use the special Elemental Skill Will to Purge, dealing 150% of its original DMG and switching to Maid: Cleaner form. Cleansing Edict is removed when Danica leaves the field.\nThe above effects will not be triggered again while Storm Anchor is active.\n\nDanica also grants 10 stacks of Raise a Chorus to all nearby party members when she summons Storm Anchor.\nCharacters with this effect consume 1 stack of Raise a Chorus when dealing Stellar-Conduct reaction DMG, increasing that DMG by an amount equal to 80% of Danica's ATK.\nAdditionally, Danica can consume up to 2 stacks of Raise a Chorus when she deals Stellar-Conduct reaction DMG in Maid: Cleaner form, increasing that DMG by an amount equal to 500% of her ATK.\nResetting Storm Anchor's duration or using the special Elemental Skill Will to Purge by holding the Normal Attack button resets the number of Raise a Chorus stacks held by all nearby party members.",
+          "image": "Constellation/Stillness_Amid_Searing_Sands.png"
+        },
+        "3": {
+          "name": "Shadow in a Forest of Blades",
+          "effect": "Increases the Level of Rite to Cleanse the World by 3.\nMaximum upgrade level is 15.",
+          "image": "Constellation/Shadow_in_a_Forest_of_Blades.png"
+        },
+        "4": {
+          "name": "Shield in the Bitter Cold",
+          "effect": "Other nearby party members regenerate 3 Elemental Energy when the active character protected by Royal Aegis deals Stellar-Conduct reaction DMG to an opponent. This effect can be triggered once every 3.5s.\nDanica also creates a Royal Aegis when she enters Maid: Cleaner form. This shield lasts until she leaves this form or leaves the field.",
+          "image": "Constellation/Shield_in_the_Bitter_Cold.png"
+        },
+        "5": {
+          "name": "Mediation Amid Discord",
+          "effect": "Increases the Level of Scouring Anchor by 3.\nMaximum upgrade level is 15.",
+          "image": "Constellation/Mediation_Amid_Discord.png"
+        },
+        "6": {
+          "name": "The Star That Wakes Ere Dawn Breaks",
+          "effect": "Nearby party members' Stellar-Conduct reaction DMG is elevated by 15% while the Storm Anchor is present.\nAdditionally, Danica's Attendant Forms gain the following enhancements:\nMaid: Royal Guard form: Increases the Stellar-Conduct reaction DMG dealt by the active party member by 10% for every 1000 ATK Danica has, up to a maximum increase of 40%;\nMaid: Cleaner form: Danica's special Elemental Skill Will to Purge gains 2.5% CRIT Rate and 25% CRIT DMG for every 500 ATK she has. These bonuses are capped at 10% CRIT Rate and 100% CRIT DMG.\nThese form-specific enhancements last until Danica leaves the corresponding Attendant Form.",
+          "image": "Constellation/The_Star_That_Wakes_Ere_Dawn_Breaks.png"
+        }
+      },
+      "ascension": {
+        "1": {
+          "material2qty": 0,
+          "material1": "Vajrada_Amethyst_Silver",
+          "material1qty": 1,
+          "mora": 20000,
+          "material2": null,
+          "level": 20,
+          "material4": "Ethereal_Glimmershard",
+          "material4qty": 3,
+          "material3qty": 3,
+          "material3": "Flockingweed",
+          "material1type": "gem1",
+          "material2type": null,
+          "material3type": "local_speciality",
+          "material4type": "common1"
+        },
+        "2": {
+          "material2qty": 2,
+          "material1": "Vajrada_Amethyst_Fragment",
+          "material1qty": 3,
+          "mora": 40000,
+          "material2": "Damaged_Flint",
+          "level": 40,
+          "material4": "Ethereal_Glimmershard",
+          "material4qty": 15,
+          "material3qty": 10,
+          "material3": "Flockingweed",
+          "material1type": "gem2",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common1"
+        },
+        "3": {
+          "material2qty": 4,
+          "material1": "Vajrada_Amethyst_Fragment",
+          "material1qty": 6,
+          "mora": 60000,
+          "material2": "Damaged_Flint",
+          "level": 50,
+          "material4": "Ethereal_Crystal",
+          "material4qty": 12,
+          "material3qty": 20,
+          "material3": "Flockingweed",
+          "material1type": "gem2",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common2"
+        },
+        "4": {
+          "material2qty": 8,
+          "material1": "Vajrada_Amethyst_Chunk",
+          "material1qty": 3,
+          "mora": 80000,
+          "material2": "Damaged_Flint",
+          "level": 60,
+          "material4": "Ethereal_Crystal",
+          "material4qty": 18,
+          "material3qty": 30,
+          "material3": "Flockingweed",
+          "material1type": "gem3",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common2"
+        },
+        "5": {
+          "material2qty": 12,
+          "material1": "Vajrada_Amethyst_Chunk",
+          "material1qty": 6,
+          "mora": 100000,
+          "material2": "Damaged_Flint",
+          "level": 70,
+          "material4": "Ethereal_Crystalscale_Stone",
+          "material4qty": 12,
+          "material3qty": 45,
+          "material3": "Flockingweed",
+          "material1type": "gem3",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common3"
+        },
+        "6": {
+          "material2qty": 20,
+          "material1": "Vajrada_Amethyst_Gemstone",
+          "material1qty": 6,
+          "mora": 120000,
+          "material2": "Damaged_Flint",
+          "level": 80,
+          "material4": "Ethereal_Crystalscale_Stone",
+          "material4qty": 24,
+          "material3qty": 60,
+          "material3": "Flockingweed",
+          "material1type": "gem4",
+          "material2type": "boss_drop",
+          "material3type": "local_speciality",
+          "material4type": "common3"
+        }
+      },
+      "materials": {
+        "ascension": {
+          "common1": "Ethereal_Glimmershard",
+          "common2": "Ethereal_Crystal",
+          "common3": "Ethereal_Crystalscale_Stone",
+          "gem1": "Vajrada_Amethyst_Silver",
+          "gem2": "Vajrada_Amethyst_Fragment",
+          "gem3": "Vajrada_Amethyst_Chunk",
+          "gem4": "Vajrada_Amethyst_Gemstone",
+          "boss_drop": "Damaged_Flint",
+          "local_speciality": "Flockingweed"
+        },
+        "talents": {
+          "common1": "Ethereal_Glimmershard",
+          "common2": "Ethereal_Crystal",
+          "common3": "Ethereal_Crystalscale_Stone",
+          "mastery1": "Teachings_of_Glory",
+          "mastery2": "Guide_to_Glory",
+          "mastery3": "Philosophies_of_Glory",
+          "weekly_boss_drop": "Twisted_Withered_Branch",
+          "crown": "Crown_of_Insight"
+        }
+      },
+      "introduction": "The Head Maid of Zapolyarny Palace, exacting in her duties and formidable in combat. Beneath her silence and solemn bearing lies an unwavering resolve to sweep aside every obstacle in the Tsaritsa's path.",
+      "paimonmoepath": "characters/danica",
+      "genshinggpath": "characters/danica",
+      "element": "Electro",
+      "released": true,
+      "wiki": "https://genshin-impact.fandom.com/wiki/Danica",
+      "hoyowiki": 13836,
+      "subCollection": {}
+    },
     "Dori": {
       "image": "Characters/Electro/Dori.png",
       "gender": "Female",
